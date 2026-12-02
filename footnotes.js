@@ -1,5 +1,5 @@
 // =====================================================================
-//  DAFTAR FOOTNOTE (1 s.d. 269) — naskah sidang (file skripsi 02-12-2026).
+//  DAFTAR FOOTNOTE (1 s.d. 269) — naskah sidang (file skripsi 03-12-2026).
 //  jenis: dokumen | jurnal | skripsi | laporan | web | pasal | buku
 //  'pasal' dan 'buku' (buku fisik) TIDAK punya popup.
 //  sumber: nomor footnote tempat sumber ini pertama kali dikutip lengkap.
@@ -273,7 +273,7 @@ window.FOOTNOTES = [
   },
   {
     "no": 39,
-    "sitasi": "Muhamad Dafa Razwa Ramadhan, \"Perspektif Hukum Terhadap Cryptocurrency Sebagai Harta Pailit\". (Skripsi, Fakultas Hukum, Universitas Lampung, 2023), diakses pada laman http://digilib.unila.ac.id/76712/.",
+    "sitasi": "Muhamad Dafa Razwa Ramadhan, \"Perspektif Hukum Terhadap Cryptocurrency Sebagai Boedel Pailit\". (Skripsi, Fakultas Hukum, Universitas Lampung, 2023), diakses pada laman http://digilib.unila.ac.id/76712/.",
     "url": "http://digilib.unila.ac.id/76712/",
     "jenis": "skripsi",
     "sumber": 39
@@ -287,7 +287,7 @@ window.FOOTNOTES = [
   },
   {
     "no": 41,
-    "sitasi": "Al Kindi, \"Perlindungan Hukum Pelanggan Aset Kripto Terhadap Investasi Aset Kripto ASIXV2V2 Berdasarkan Peraturan BAPPEBTI Nomor 4 Tahun 2023\". (Skripsi, Fakultas Hukum, Universitas Islam Indonesia, 2023), diakses pada laman https://dspace.uii.ac.id/bitstream/handle/123456789/46572/19410184.pdf?sequence=1&isAllowed=y.",
+    "sitasi": "Al Kindi, \"Perlindungan Hukum Pelanggan Aset Kripto Terhadap Investasi Aset Kripto ASIXV2V Berdasarkan Peraturan BAPPEBTI Nomor 4 Tahun 2023\". (Skripsi, Fakultas Hukum, Universitas Islam Indonesia, 2023), diakses pada laman https://dspace.uii.ac.id/bitstream/handle/123456789/46572/19410184.pdf?sequence=1&isAllowed=y.",
     "url": "https://dspace.uii.ac.id/bitstream/handle/123456789/46572/19410184.pdf?sequence=1&isAllowed=y",
     "jenis": "skripsi",
     "sumber": 41
@@ -609,7 +609,7 @@ window.FOOTNOTES = [
   },
   {
     "no": 87,
-    "sitasi": "Ibid., hal 166--168.",
+    "sitasi": "Ibid., hal 166-169.",
     "url": "https://journal.appihi.or.id/index.php/Aliansi/article/view/394",
     "jenis": "jurnal",
     "sumber": 85
@@ -721,7 +721,7 @@ window.FOOTNOTES = [
   },
   {
     "no": 103,
-    "sitasi": "Ibid., hal 891.",
+    "sitasi": "Ibid., hal 891 dan 897.",
     "url": "https://journal.stekom.ac.id/index.php/Hakim/article/view/2206",
     "jenis": "jurnal",
     "sumber": 102
@@ -735,8 +735,8 @@ window.FOOTNOTES = [
   },
   {
     "no": 105,
-    "sitasi": "Siaran Pers, Otoritas Jasa Keuangan, \"Siaran Pers: OJK Terbitkan Whitelist Penyelenggara Perdagangan Aset Keuangan Digital dan Aset Kripto Berizin/Terdaftar\", 19 Desember 2025, diakses pada laman web https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Whitelist-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Dan-Aset-Kripto-Berizin.aspx. Pada tanggal 7 April 2026, pukul 12:24.",
-    "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Whitelist-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Dan-Aset-Kripto-Berizin.aspx",
+    "sitasi": "Otoritas Jasa Keuangan, \"Daftar Penyelenggara Perdagangan Aset Keuangan Digital Posisi 22 September 2026\", diakses pada laman web https://ojk.go.id/id/Fungsi-Utama/ITSK/Perizinan-ITSK-Aset-Keuangan-Digital-Aset-Kripto/Pages/Daftar-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Posisi-22-September-2026.aspx. Pada tanggal 3 Desember 2026, pukul 01:00.",
+    "url": "https://ojk.go.id/id/Fungsi-Utama/ITSK/Perizinan-ITSK-Aset-Keuangan-Digital-Aset-Kripto/Pages/Daftar-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Posisi-22-September-2026.aspx",
     "jenis": "web",
     "sumber": 105
   },
@@ -756,15 +756,15 @@ window.FOOTNOTES = [
   },
   {
     "no": 108,
-    "sitasi": "Siaran Pers, Otoritas Jasa Keuangan, Loc.cit., (lihat footnote 105).",
-    "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Whitelist-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Dan-Aset-Kripto-Berizin.aspx",
+    "sitasi": "Otoritas Jasa Keuangan, Loc.cit., (lihat footnote 105).",
+    "url": "https://ojk.go.id/id/Fungsi-Utama/ITSK/Perizinan-ITSK-Aset-Keuangan-Digital-Aset-Kripto/Pages/Daftar-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Posisi-22-September-2026.aspx",
     "jenis": "web",
     "sumber": 105
   },
   {
     "no": 109,
     "sitasi": "Ibid.",
-    "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Whitelist-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Dan-Aset-Kripto-Berizin.aspx",
+    "url": "https://ojk.go.id/id/Fungsi-Utama/ITSK/Perizinan-ITSK-Aset-Keuangan-Digital-Aset-Kripto/Pages/Daftar-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Posisi-22-September-2026.aspx",
     "jenis": "web",
     "sumber": 105
   },
@@ -1218,7 +1218,7 @@ window.FOOTNOTES = [
   },
   {
     "no": 174,
-    "sitasi": "KordaMentha, \"Scheme Meeting of the Creditors of the Companies\", 22 November 2023, hal 3, diakses pada laman https://mcusercontent.com/9e06f492ea598c5ce2b6951aa/files/5aaebfc7-adb7-8834-d681-6091d80052f3/Zipmex_Scheme_Meeting_Slides.01.pdf. Pada tanggal 6 November 2026, pukul 03:00.",
+    "sitasi": "KordaMentha, \"Scheme Meeting of the Creditors of the Companies\", 22 November 2023, hal 4, diakses pada laman https://mcusercontent.com/9e06f492ea598c5ce2b6951aa/files/5aaebfc7-adb7-8834-d681-6091d80052f3/Zipmex_Scheme_Meeting_Slides.01.pdf. Pada tanggal 6 November 2026, pukul 03:00.",
     "url": "https://mcusercontent.com/9e06f492ea598c5ce2b6951aa/files/5aaebfc7-adb7-8834-d681-6091d80052f3/Zipmex_Scheme_Meeting_Slides.01.pdf",
     "jenis": "laporan",
     "sumber": 174
@@ -1232,7 +1232,7 @@ window.FOOTNOTES = [
   },
   {
     "no": 176,
-    "sitasi": "KordaMentha, \"Scheme Meeting of the Creditors of the Companies\", Op.cit., hal 3 dan 18.",
+    "sitasi": "KordaMentha, \"Scheme Meeting of the Creditors of the Companies\", Op.cit., hal 4 dan 19.",
     "url": "https://mcusercontent.com/9e06f492ea598c5ce2b6951aa/files/5aaebfc7-adb7-8834-d681-6091d80052f3/Zipmex_Scheme_Meeting_Slides.01.pdf",
     "jenis": "laporan",
     "sumber": 174

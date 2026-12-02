@@ -1,5 +1,5 @@
 // =====================================================================
-//  BUKTI KUTIPAN — isi popup tiap footnote (versi sidang, file skripsi 02-12-2026).
+//  BUKTI KUTIPAN — isi popup tiap footnote (versi sidang, file skripsi 03-12-2026).
 //  gambar[].src = screenshot asli (distabilo), gambar[].src_id = terjemahan
 //  Gambar lama ada di folder img./ , gambar baru (02-12-2026) di folder img2/
 //  langsung = URL → klik footnote langsung membuka link (tanpa popup)
@@ -138,7 +138,7 @@ window.BUKTI = {
       "halaman": "Bloomberg (sumber berbayar) — judul artikel",
       "kutipan": "\"Panicky FTX Clients Withdrew $430 Million of Bitcoin in a Few Days\"",
       "terjemahan": "Klien FTX yang panik menarik Bitcoin senilai US$430 juta dalam beberapa hari.",
-      "catatan": "Artikel Bloomberg hanya bisa dibaca penuh oleh pelanggan, sehingga yang ditampilkan di sini adalah judul artikelnya. Klik \"Buka sumber asli\" untuk membuka artikelnya."
+      "catatan": "Artikel Bloomberg hanya bisa dibaca penuh oleh pelanggan, sehingga yang ditampilkan di sini adalah judul artikelnya. Klik \"Buka sumber asli\" untuk membuka artikelnya. Angka penarikan \"miliaran dolar\" pada kalimat skripsi terlihat dari penurunan saldo FTX pada Gambar 1.4 (lihat footnote 13: dari sekitar US$11 miliar pada 2 November 2022 menjadi sekitar US$2 miliar dalam beberapa hari). Artikel ini menguatkan terjadinya penarikan massal dalam beberapa hari."
   },
   15: {
       "halaman": "Bloomberg (sumber berbayar) — judul artikel",
@@ -233,7 +233,7 @@ window.BUKTI = {
   },
   39: {
       "halaman": "Halaman judul",
-      "catatan": "Footnote merujuk skripsi secara keseluruhan (tanpa nomor halaman), sehingga yang ditampilkan adalah halaman judulnya. Perhatikan: judul di halaman sampul berbunyi “…Sebagai Boedel Pailit”, sedangkan di footnote tertulis “…Sebagai Harta Pailit”.",
+      "catatan": "Footnote merujuk skripsi secara keseluruhan (tanpa nomor halaman), sehingga yang ditampilkan adalah halaman judulnya.",
       "gambar": [
           {
               "src": "img./fn035-1-asli.png",
@@ -246,7 +246,7 @@ window.BUKTI = {
   },
   41: {
       "halaman": "Halaman judul",
-      "catatan": "Footnote merujuk skripsi secara keseluruhan (tanpa nomor halaman), sehingga yang ditampilkan adalah halaman judulnya. Perhatikan: di halaman sampul tertulis “ASIXV2V”, sedangkan di footnote tertulis “ASIXV2V2”.",
+      "catatan": "Footnote merujuk skripsi secara keseluruhan (tanpa nomor halaman), sehingga yang ditampilkan adalah halaman judulnya.",
       "gambar": [
           {
               "src": "img./fn037-1-asli.png",
@@ -363,7 +363,7 @@ window.BUKTI = {
       "kutipan": "Bezit sendiri, menurut ketentuan Pasal 529 KUHPerdata, ialah kedudukan seseorang yang menguasai suatu kebendaan, baik dengan diri sendiri, maupun dengan perantaraan orang lain, dan yang mempertahankan atau menikmatinya selaku orang yang memiliki kebendaan itu."
   },
   87: {
-      "halaman": "Hal. 168–169 (berkas PDF hal. 11–12)",
+      "halaman": "Hal. 166–169 (gambar: hal. 168–169, berkas PDF hal. 11–12)",
       "catatan": "Occupatio dan traditio/levering dijelaskan di hal. 166–167, perolehan lewat mining di hal. 168, dan penerapan levering pada aset kripto berlanjut di hal. 169.",
       "gambar": [
           {
@@ -491,26 +491,60 @@ window.BUKTI = {
       "kutipan": "Di Indonesia, pengawasan aset kripto pada awalnya dilakukan oleh Badan Pengawas Perdagangan Berjangka Komoditi (Kusumaningsih, 2023). Namun, seiring dengan perkembangan aset kripto yang semakin kompleks dan keperluan terhadap praktik integrasi dengan sistem keuangan yang semakin luas, maka pemerintah melalui Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan (UU P2SK) Pasal 312 secara eksplisit memutuskan untuk memindahkan kewenangan pengawasan aset kripto ke Otoritas Jasa Keuangan (Lewiandy, 2022)."
   },
   103: {
-      "halaman": "Hal. 891 (berkas PDF hal. 5)",
+      "halaman": "Hal. 891 dan 897 (berkas PDF hal. 5 dan 11)",
       "gambar": [
           {
               "src": "img./fn099-1-asli.png",
               "ket": "HAKIM Vol. 2 No. 4, hal. 891"
+          },
+          {
+              "src": "img2/fn103-2-asli.png",
+              "ket": "HAKIM Vol. 2 No. 4, hal. 897"
           }
       ],
-      "kutipan": "Meskipun masih dalam masa transisi, OJK telah menerbitkan Rancangan Peraturan OJK (RPOJK) tentang Penyelenggaraan Perdagangan Aset Keuangan Digital dan Aset Kripto, yang mencakup berbagai aspek seperti perizinan, tata kelola, perlindungan konsumen, dan perlindungan data pribadi. Selain itu, OJK juga mengadopsi seluruh regulasi yang telah ditetapkan oleh Bappebti termasuk Regulasi Bappebti No. 8/2021 dan No. 11/2022 yang mengatur perdagangan dan daftar aset kripto yang dapat diperdagangkan. Dengan adanya regulasi tersebut, OJK memiliki tujuan untuk menciptakan kepastian hukum dan meningkatkan kepercayaan konsumen terhadap investasi di aset kripto, serta memastikan bahwa perdagangan dilakukan secara transparan dan aman (Kontan.co.id, 2024)."
+      "kutipan": "Meskipun masih dalam masa transisi, OJK telah menerbitkan Rancangan Peraturan OJK (RPOJK) tentang Penyelenggaraan Perdagangan Aset Keuangan Digital dan Aset Kripto, yang mencakup berbagai aspek seperti perizinan, tata kelola, perlindungan konsumen, dan perlindungan data pribadi. Selain itu, OJK juga mengadopsi seluruh regulasi yang telah ditetapkan oleh Bappebti termasuk Regulasi Bappebti No. 8/2021 dan No. 11/2022 yang mengatur perdagangan dan daftar aset kripto yang dapat diperdagangkan. Dengan adanya regulasi tersebut, OJK memiliki tujuan untuk menciptakan kepastian hukum dan meningkatkan kepercayaan konsumen terhadap investasi di aset kripto, serta memastikan bahwa perdagangan dilakukan secara transparan dan aman (Kontan.co.id, 2024). | Hal. 897: \"Perubahan ini akan mencakup persyaratan kelayakan bagi penyelenggara perdagangan aset kripto, standar perlindungan konsumen yang lebih tinggi, serta prosedur pelaporan yang lebih rinci.\""
   },
   104: {
       "langsung": "https://www.hukumonline.com/berita/a/ojk-perluas-aturan-perdagangan-aset-digital--derivatif-kripto-masuk-radar-pengawasan-lt6936595473363/"
   },
   105: {
-      "langsung": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Whitelist-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Dan-Aset-Kripto-Berizin.aspx"
+      "halaman": "Lampiran 1, hal. 4 — Penyelenggara Bursa Aset Keuangan Digital",
+      "gambar": [
+          {
+              "src": "img2/fn105-1-asli.png",
+              "ket": "Daftar Penyelenggara Perdagangan AKD per September 2026, hal. 4"
+          }
+      ],
+      "kutipan": "Penyelenggara Bursa Aset Keuangan Digital: PT Central Finansial X (CFX), S-7/D.07/2025 (1 Februari 2025); PT Fortuna Integritas Mandiri (ICEx), KEP-2/D.07/2026 (5 Januari 2026)",
+      "catatan": "Dokumen ini adalah lampiran PDF pada laman OJK di footnote (Lampiran 1). Klik \"Buka sumber asli\" untuk membuka lamannya."
   },
   106: {
       "langsung": "https://www.kliringkomoditi.id/cara-kerja-lembaga-kliring/"
   },
   107: {
       "langsung": "https://indodax.com/academy/penyimpanan-dana-nasabah-kripto-lokal/"
+  },
+  108: {
+      "halaman": "Lampiran 1, hal. 5 — Lembaga Kliring Penjaminan dan Penyelesaian",
+      "gambar": [
+          {
+              "src": "img2/fn108-1-asli.png",
+              "ket": "Daftar Penyelenggara Perdagangan AKD per September 2026, hal. 5"
+          }
+      ],
+      "kutipan": "Lembaga Kliring Penjaminan dan Penyelesaian Perdagangan Aset Keuangan Digital: PT Kliring Komoditi Indonesia, S-6/D.07/2025 (1 Februari 2025); PT Pranata Karya Solusi, KEP-12/D.07/2026 (2 Maret 2026)",
+      "catatan": "Loc.cit. ke footnote 105. Dokumen ini adalah lampiran PDF pada laman OJK di footnote (Lampiran 1). Klik \"Buka sumber asli\" untuk membuka lamannya."
+  },
+  109: {
+      "halaman": "Lampiran 1, hal. 6 — Pengelola Tempat Penyimpanan",
+      "gambar": [
+          {
+              "src": "img2/fn109-1-asli.png",
+              "ket": "Daftar Penyelenggara Perdagangan AKD per September 2026, hal. 6"
+          }
+      ],
+      "kutipan": "Pengelola Tempat Penyimpanan Aset Keuangan Digital: PT Kustodian Koin Indonesia, S-5/D.07/2025 (1 Februari 2025); PT Arganis Konsultindo Utama, KEP-11/D.07/2026 (2 Maret 2026)",
+      "catatan": "Ibid. (sama dengan footnote 108). Dokumen ini adalah lampiran PDF pada laman OJK di footnote (Lampiran 1). Klik \"Buka sumber asli\" untuk membuka lamannya."
   },
   110: {
       "halaman": "Hal. 95",
@@ -859,8 +893,7 @@ window.BUKTI = {
               "ket": "KordaMentha, Scheme Meeting Slides, hal. 4 — Timeline of Events",
               "src_id": "img2/fn174-1-terjemahan.png"
           }
-      ],
-      "catatan": "Footnote di skripsi menulis hal 3, tetapi linimasa ini berada di hal 4 dokumen (nomor halaman tercetak \"Page 4\" di pojok kiri bawah slide)."
+      ]
   },
   175: {
       "halaman": "[2023] SGHC 88, paragraf 2",
@@ -889,8 +922,7 @@ window.BUKTI = {
               "ket": "KordaMentha, hal. 19 — Questions & Answers",
               "src_id": "img2/fn176-2-terjemahan.png"
           }
-      ],
-      "catatan": "Footnote di skripsi menulis hal 3 dan 18, tetapi bagian yang dirujuk berada di hal 4 dan hal 19 dokumen (nomor halaman tercetak di pojok kiri bawah slide)."
+      ]
   },
   177: {
       "halaman": "[2024] SGHC 6, paragraf 8 dan 3",
@@ -1337,9 +1369,19 @@ window.BUKTI = {
       "halaman": "Hal. 7, 13, dan 16",
       "gambar": [
           {
+              "src": "img2/fn213-1-asli.png",
+              "ket": "In re FTX Trading Ltd. (3d Cir. 2024), hal. 7 — keberatan para pihak",
+              "src_id": "img2/fn213-1-terjemahan.png"
+          },
+          {
               "src": "img./fn167-1-asli.png",
-              "ket": "In re FTX Trading Ltd. (3d Cir. 2024), hal. 7",
+              "ket": "Hal. 7 — putusan Bankruptcy Court",
               "src_id": "img./fn167-1-terjemahan.png"
+          },
+          {
+              "src": "img2/fn213-2-asli.png",
+              "ket": "Hal. 13 — alasan Bankruptcy Court dan argumen debitor",
+              "src_id": "img2/fn213-2-terjemahan.png"
           },
           {
               "src": "img./fn167-2-asli.png",
@@ -1352,8 +1394,9 @@ window.BUKTI = {
               "src_id": "img./fn167-3-terjemahan.png"
           }
       ],
-      "kutipan": "The Bankruptcy Court agreed with those who opposed the motion and ruled the appointment of an examiner was discretionary under the Code. JA 17–18. The Court acknowledged FTX Group’s unsecured debt far exceeded $5 million but found the phrase “as is appropriate” in Section 1104(c) allowed it to deny the U.S. Trustee’s motion to appoint an examiner, despite the statutory requirements having been met.\n\nSecond, while a bankruptcy court must appoint an examiner if the statutory requirements are met, the phrase “as is appropriate” in Section 1104(c) means the court “retains broad discretion to direct the examiner’s investigation,” including its scope, degree, duration, and cost.\n\nFor the foregoing reasons, we reverse the decision of the Bankruptcy Court and remand with instructions to order the appointment of an examiner under 11 U.S.C. § 1104(c)(2).",
-      "terjemahan": "Bankruptcy Court sependapat dengan pihak-pihak yang menentang permohonan tersebut dan memutuskan bahwa penunjukan examiner bersifat diskresioner berdasarkan Code. JA 17–18. Pengadilan mengakui bahwa utang tanpa jaminan FTX Group jauh melebihi $5 juta, tetapi berpendapat bahwa frasa “as is appropriate” (sebagaimana patut) dalam Section 1104(c) memungkinkannya menolak permohonan U.S. Trustee untuk menunjuk examiner, meskipun persyaratan undang-undang telah terpenuhi.\n\nKedua, meskipun pengadilan kepailitan wajib menunjuk examiner apabila persyaratan undang-undang terpenuhi, frasa “as is appropriate” dalam Section 1104(c) berarti pengadilan “tetap memiliki diskresi yang luas untuk mengarahkan investigasi examiner,” termasuk ruang lingkup, tingkat, jangka waktu, dan biayanya.\n\nBerdasarkan alasan-alasan tersebut di atas, kami membatalkan putusan Bankruptcy Court dan mengembalikan perkara ini dengan perintah untuk memerintahkan penunjukan examiner berdasarkan 11 U.S.C. § 1104(c)(2)."
+      "kutipan": "Hal. 7: \"The Committee for Unsecured Creditors (“Creditors’ Committee”), the Joint Provisional Liquidators of FTX Digital Markets Ltd., and the Debtors filed their objections to the U.S. Trustee’s motion. … They claimed such an appointment here would be highly inappropriate, given that an investigation would create an unjustifiable cost for creditors, interfere with their efforts to stabilize FTX Group, duplicate their findings of management wrongdoing …\" | Hal. 13: \"In this instance, the Bankruptcy Court denied the motion for an examiner in part because it deemed Mr. Ray to be “completely independent” from FTX’s founding members and that any remaining prior officers “have been stripped of any decision making authority.” JA 9–10. On appeal, the debtors in possession and the Creditors’ Committee argue an investigation would be duplicative and wasteful given their ongoing efforts to uncover all pre-petition mismanagement.\" | The Bankruptcy Court agreed with those who opposed the motion and ruled the appointment of an examiner was discretionary under the Code. JA 17–18. The Court acknowledged FTX Group’s unsecured debt far exceeded $5 million but found the phrase “as is appropriate” in Section 1104(c) allowed it to deny the U.S. Trustee’s motion to appoint an examiner, despite the statutory requirements having been met.\n\nSecond, while a bankruptcy court must appoint an examiner if the statutory requirements are met, the phrase “as is appropriate” in Section 1104(c) means the court “retains broad discretion to direct the examiner’s investigation,” including its scope, degree, duration, and cost.\n\nFor the foregoing reasons, we reverse the decision of the Bankruptcy Court and remand with instructions to order the appointment of an examiner under 11 U.S.C. § 1104(c)(2).",
+      "terjemahan": "Hal. 7: Creditors’ Committee, Joint Provisional Liquidators FTX Digital Markets Ltd., dan para Debitor mengajukan keberatan atas permohonan U.S. Trustee. … Mereka menyatakan penunjukan tersebut sangat tidak patut, karena investigasi akan menimbulkan biaya yang tidak wajar bagi kreditor, mengganggu upaya menstabilkan FTX Group, dan mengulang temuan mereka tentang kesalahan manajemen … | Hal. 13: Bankruptcy Court menolak permohonan examiner antara lain karena memandang Mr. Ray “sepenuhnya independen” dari para pendiri FTX dan pejabat lama yang tersisa “telah dicabut seluruh kewenangannya untuk mengambil keputusan.” Dalam banding, debtors in possession dan Creditors’ Committee berargumen bahwa investigasi akan tumpang tindih dan sia-sia mengingat upaya yang sedang mereka jalankan untuk mengungkap seluruh kesalahan pengelolaan sebelum permohonan kepailitan. | Bankruptcy Court sependapat dengan pihak-pihak yang menentang permohonan tersebut dan memutuskan bahwa penunjukan examiner bersifat diskresioner berdasarkan Code. JA 17–18. Pengadilan mengakui bahwa utang tanpa jaminan FTX Group jauh melebihi $5 juta, tetapi berpendapat bahwa frasa “as is appropriate” (sebagaimana patut) dalam Section 1104(c) memungkinkannya menolak permohonan U.S. Trustee untuk menunjuk examiner, meskipun persyaratan undang-undang telah terpenuhi.\n\nKedua, meskipun pengadilan kepailitan wajib menunjuk examiner apabila persyaratan undang-undang terpenuhi, frasa “as is appropriate” dalam Section 1104(c) berarti pengadilan “tetap memiliki diskresi yang luas untuk mengarahkan investigasi examiner,” termasuk ruang lingkup, tingkat, jangka waktu, dan biayanya.\n\nBerdasarkan alasan-alasan tersebut di atas, kami membatalkan putusan Bankruptcy Court dan mengembalikan perkara ini dengan perintah untuk memerintahkan penunjukan examiner berdasarkan 11 U.S.C. § 1104(c)(2).",
+      "catatan": "Tanggal sidang 15 Februari 2023 dan penolakan permohonan didukung Order Denying Appointment of Examiner (footnote 212)."
   },
   214: {
       "halaman": "Hal. 3, paragraf 8–10",
