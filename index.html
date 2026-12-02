@@ -58,7 +58,7 @@
   /* ---------- popup ---------- */
   .overlay { position: fixed; inset: 0; z-index: 10; background: rgba(20, 14, 8, .5); display: none; overflow-y: auto; padding: 4vh 12px; }
   .overlay.open { display: block; }
-  .modal { background: var(--paper); max-width: 1240px; margin: 0 auto; border-radius: 14px; box-shadow: var(--shadow); }
+  .modal { background: var(--paper); max-width: 980px; margin: 0 auto; border-radius: 14px; box-shadow: var(--shadow); }
   .m-head { display: flex; align-items: center; gap: 10px; padding: 16px 20px; border-bottom: 1px solid var(--line); position: sticky; top: -4vh; background: var(--paper); border-radius: 14px 14px 0 0; }
   .m-head h2 { font-size: 1.05rem; margin: 0; flex: 1; font-weight: 600; }
   .icon-btn { all: unset; cursor: pointer; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 8px; color: var(--muted); font: 1.2rem var(--sans); }
@@ -161,7 +161,7 @@
   const LABEL = { dokumen: "Dokumen", jurnal: "Jurnal", skripsi: "Skripsi", laporan: "Laporan", web: "Laman web", ebook: "E-book", file: "File", pasal: "Pasal", buku: "Buku fisik" };
   const TANPA_POPUP = new Set(["pasal", "buku"]);
 
-  // Sumber berbayar: klik footnote langsung membuka artikelnya (tanpa popup)
+  // Sumber berbayar: kalau bukti.js punya isi (judul + terjemahan), tampil popup; kalau kosong, langsung buka artikelnya
   const LANGSUNG_DOMAIN = /\b(bloomberg\.com|bloomberglaw\.com)\b/i;
 
   const FN = (window.FOOTNOTES || []).map(f => {
@@ -169,7 +169,7 @@
     const b = (window.BUKTI || {})[f.no] || (window.BUKTI || {})[root.no]?.langsung && { langsung: window.BUKTI[root.no].langsung } || null;
     const jenis = (b && b.jenis) || f.jenis;
     const url = f.url || root.url;
-    const langsung = (b && b.langsung) || (LANGSUNG_DOMAIN.test(url) ? url : "");
+    const langsung = (b && b.langsung) || (LANGSUNG_DOMAIN.test(url) && !(b && (b.kutipan || (b.gambar && b.gambar.length))) ? url : "");
     const isi = !!(b && (b.kutipan || b.terjemahan || (b.gambar && b.gambar.length)));
     return { ...f, jenis, bukti: b, root, langsung, popup: !TANPA_POPUP.has(jenis) && !langsung, isi };
   });
